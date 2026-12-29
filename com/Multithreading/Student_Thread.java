@@ -12,7 +12,6 @@ public class Student_Thread {
 		s1.start();
 		s2.start();
 	}
-	
 }
 class student extends Thread{
 	
@@ -21,7 +20,6 @@ class student extends Thread{
 	int stmarks;
 	int spercentage;
 	public student(int stno, String stname, int stmarks, int spercentage) {
-		super();
 		this.stno = stno;
 		this.stname = stname;
 		this.stmarks = stmarks;
